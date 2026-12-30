@@ -17,17 +17,9 @@ Frontend Developer | Undergraduate Computer Engineering 2023 at Universitas Dipo
 
 #### 📊 GitHub Stats:
 
-![](https://github-readme-stats.vercel.app/api?username=ezarwiratama&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ezarwiratama&theme=tokyonight&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ezarwiratama&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
-
-#### 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=ezarwiratama&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4)
-
-#### 🔝 Top Contributed Repo
-
-![](https://github-contributor-stats.vercel.app/api?username=ezarwiratama&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+![](https://github-readme-stats.shion.dev/api?username=ezarwiratama&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=ezarwiratama&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=ezarwiratama&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ## 🎮 Play Game With Me!
 
